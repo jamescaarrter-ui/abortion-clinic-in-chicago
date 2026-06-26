@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Primary Care & Sexual Health | Serenity Choice Health Chicago</title>
+    <style>
+        /* unique css – serene, confident, modern */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f2f0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            line-height: 1.6;
+            color: #1e1e2a;
+        }
+
+        .guest-post {
+            max-width: 1100px;
+            background: white;
+            border-radius: 36px 36px 36px 36px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.03);
+            padding: 48px 52px;
+            transition: all 0.2s ease;
+        }
+
+        @media (max-width: 700px) {
+            .guest-post {
+                padding: 28px 18px;
+            }
+        }
+
+        /* header area */
+        .post-header {
+            border-bottom: 2px solid #f0eae8;
+            padding-bottom: 28px;
+            margin-bottom: 32px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .post-header h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            background: linear-gradient(145deg, #2b2b3a, #3e3e5a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+            max-width: 800px;
+        }
+
+        .header-tag {
+            background: #e7e0db;
+            padding: 10px 20px;
+            border-radius: 60px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #2f2f3f;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 700px) {
+            .post-header h1 {
+                font-size: 1.8rem;
+            }
+            .header-tag {
+                margin-top: 12px;
+                white-space: normal;
+            }
+        }
+
+        /* clinic badge */
+        .clinic-badge {
+            background: #f3efec;
+            border-radius: 100px;
+            padding: 12px 24px;
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px 28px;
+            margin-bottom: 32px;
+            font-size: 0.95rem;
+            border: 1px solid #e5ddda;
+        }
+
+        .clinic-badge span {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .clinic-badge i {
+            font-style: normal;
+            font-weight: 500;
+            background: #d3cac5;
+            border-radius: 40px;
+            padding: 2px 12px;
+            font-size: 0.8rem;
+            color: #1e1e2a;
+        }
+
+        /* feature grid – services snapshot */
+        .service-snapshot {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+            margin: 30px 0 36px 0;
+        }
+
+        .snapshot-item {
+            background: #faf8f7;
+            padding: 18px 14px;
+            border-radius: 28px;
+            border: 1px solid #eee8e5;
+            text-align: center;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: 0.1s ease;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.01);
+        }
+
+        .snapshot-item strong {
+            display: block;
+            font-weight: 600;
+            color: #1f1f30;
+            margin-bottom: 6px;
+            font-size: 1rem;
+        }
+
+        /* main content typography */
+        h2 {
+            font-size: 1.7rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            margin: 40px 0 16px 0;
+            color: #1e1e30;
+            border-left: 6px solid #b7a69e;
+            padding-left: 20px;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin: 28px 0 10px 0;
+            color: #2b2b40;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            color: #2c2c3a;
+        }
+
+        .lead {
+            font-size: 1.1rem;
+            font-weight: 400;
+            background: #f9f6f4;
+            padding: 18px 24px;
+            border-radius: 32px;
+            border-left: 4px solid #c3b2aa;
+            margin: 24px 0 28px 0;
+        }
+
+        ul, ol {
+            padding-left: 28px;
+            margin: 16px 0 22px 0;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* service cards */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 24px 20px;
+            margin: 30px 0 20px 0;
+        }
+
+        .service-card {
+            background: #fcfaf9;
+            padding: 20px 18px 18px 18px;
+            border-radius: 28px;
+            border: 1px solid #eee7e4;
+            transition: 0.2s ease;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.01);
+        }
+
+        .service-card h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+            letter-spacing: -0.2px;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: #3a3a4a;
+            margin-bottom: 6px;
+        }
+
+        .service-card:hover {
+            border-color: #c6b7b0;
+            background: #fcf9f8;
+        }
+
+        /* cta / highlight */
+        .cta-box {
+            background: #2b2838;
+            color: white;
+            border-radius: 40px;
+            padding: 32px 36px;
+            margin: 48px 0 20px 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cta-box h3 {
+            color: white;
+            margin: 0 0 6px 0;
+            font-weight: 500;
+            letter-spacing: -0.3px;
+        }
+
+        .cta-box p {
+            color: #d6d0cd;
+            margin: 0;
+        }
+
+        .cta-btn {
+            background: white;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 100px;
+            font-weight: 600;
+            color: #1e1e30;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: 0.15s ease;
+            display: inline-block;
+            margin-top: 12px;
+        }
+
+        .cta-btn:hover {
+            background: #f0ecea;
+            transform: scale(0.97);
+        }
+
+        /* faq style */
+        .faq-item {
+            background: #f8f5f3;
+            border-radius: 24px;
+            padding: 14px 22px;
+            margin: 12px 0;
+            border-left: 4px solid #c7b9b2;
+        }
+
+        .faq-item strong {
+            display: block;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #1f1f32;
+        }
+
+        .faq-item p {
+            margin: 6px 0 0 0;
+            color: #2d2d40;
+        }
+
+        /* footer */
+        .post-footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 2px solid #ede7e4;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 16px;
+            font-size: 0.9rem;
+            color: #4f4f62;
+        }
+
+        .footer-contact {
+            background: #f4efec;
+            padding: 8px 22px;
+            border-radius: 60px;
+        }
+
+        hr {
+            border: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #dad0cb, transparent);
+            margin: 36px 0 16px 0;
+        }
+
+        .small-note {
+            background: #f3efec;
+            padding: 6px 18px;
+            border-radius: 60px;
+            font-size: 0.8rem;
+            display: inline-block;
+        }
+
+        /* responsive */
+        @media (max-width: 550px) {
+            .cta-box {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .cta-btn {
+                width: 100%;
+                text-align: center;
+                margin-top: 18px;
+            }
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="guest-post">
+        <!-- header -->
+        <div class="post-header">
+            <h1>Women’s Primary Care &amp; Sexual Health · Chicago</h1>
+            <div class="header-tag">⭐ same-day · private · no judgment</div>
+        </div>
+
+        <!-- clinic info badge -->
+        <div class="clinic-badge">
+            <span>📍 1552 W 90th St, Chicago, IL 60620</span>
+            <span>📞 (307) 206-0884</span>
+            <span>🕒 M–F 9am–9pm · Sat–Sun 10am–6pm</span>
+            <span><i>HIPAA</i> · <i>Medicaid</i> · <i>telehealth</i></span>
+        </div>
+
+        <!-- intro / lead -->
+        <p class="lead"><strong>Serenity Choice Health</strong> — where women’s primary care, birth control, and STI/STD testing meet genuine respect, clinical thoroughness, and real follow‑up. Licensed Illinois providers, flexible scheduling, and a setting built for your comfort.</p>
+
+        <!-- snapshot: three core services -->
+        <div class="service-snapshot">
+            <div class="snapshot-item"><strong>🩺 Primary Care</strong> Annual exams · Pap · hormones · menstrual health</div>
+            <div class="snapshot-item"><strong>💊 Birth Control</strong> Counseling · oral · IUD · implant · emergency</div>
+            <div class="snapshot-item"><strong>🧪 STI/STD Testing</strong> Full panel · HIV · same‑visit treatment</div>
+        </div>
+
+        <!-- ===== WOMEN'S PRIMARY CARE ===== -->
+        <h2>Complete Women’s Primary Care</h2>
+        <p>From annual wellness exams to cervical cancer screening, hormone management, and menstrual health — we take the time to understand your full picture. No rushed appointments, no generic checklists. Your health history, your goals, your care.</p>
+
+        <div class="service-grid">
+            <div class="service-card"><h4>Annual Wellness Exams</h4><p>Comprehensive physical, reproductive review, and preventive screenings tailored to your age and risk profile.</p></div>
+            <div class="service-card"><h4>Pap Smears &amp; Cervical Screening</h4><p>Regular, clinically timed pap smears with clear result explanations and immediate follow‑up if needed.</p></div>
+            <div class="service-card"><h4>Hormone Consultations</h4><p>Targeted lab work for fatigue, mood shifts, weight changes, cycle irregularities — treat the root cause.</p></div>
+            <div class="service-card"><h4>Menstrual Health Support</h4><p>Heavy periods, severe cramping, unpredictable cycles — we identify drivers and offer lasting relief.</p></div>
+        </div>
+
+        <p><strong>Common concerns we address:</strong> pelvic pain, recurrent UTIs, vaginal infections, pregnancy testing, and establishing consistent primary care in Chicago. <strong>We accept Medicaid &amp; most insurance.</strong></p>
+
+        <hr>
+
+        <!-- ===== BIRTH CONTROL ===== -->
+        <h2>Birth Control &amp; Contraceptive Care</h2>
+        <p>Contraceptive decisions deserve a real conversation — not a rushed prescription. We review your health history, lifestyle, and preferences before discussing any method. Whether you’re starting birth control, switching methods, or need emergency contraception, we’re here without pressure.</p>
+
+        <div class="service-grid">
+            <div class="service-card"><h4>First‑Time Birth Control</h4><p>Plain‑language guidance through every option — pills, patch, ring, IUD, implant, and more.</p></div>
+            <div class="service-card"><h4>Oral &amp; Hormonal Methods</h4><p>Personalized pill formulations, patch, vaginal ring, and injectables — prescribed to fit your body.</p></div>
+            <div class="service-card"><h4>Long‑Acting Contraceptives</h4><p>In‑depth counseling on IUDs (hormonal &amp; non‑hormonal) and subdermal implants.</p></div>
+            <div class="service-card"><h4>Emergency Contraception</h4><p>Same‑day telehealth or in‑clinic consultations — accurate information without judgment.</p></div>
+        </div>
+
+        <p><strong>Method switching?</strong> If side effects or lifestyle changes make your current method feel wrong, we support a smooth transition to something better. <strong>Same‑day prescriptions for most methods.</strong></p>
+
+        <hr>
+
+        <!-- ===== STI / STD TESTING ===== -->
+        <h2>STI &amp; STD Testing — Private &amp; Fast</h2>
+        <p>Sexual health testing carries enough anxiety — our environment is built for discretion, respect, and clinical thoroughness. Full panel screening, HIV rapid testing, and same‑visit treatment prescriptions when needed. No judgment, no delays.</p>
+
+        <div class="service-grid">
+            <div class="service-card"><h4>Full STI Panel</h4><p>Chlamydia, gonorrhea, syphilis, herpes, HIV, hepatitis — one visit, complete picture.</p></div>
+            <div class="service-card"><h4>HIV Testing &amp; Counseling</h4><p>Rapid, confidential HIV testing with same‑day results and pre‑/post‑exposure guidance.</p></div>
+            <div class="service-card"><h4>Chlamydia &amp; Gonorrhea</h4><p>Accurate screening with same‑visit treatment — asymptomatic? We screen anyway.</p></div>
+            <div class="service-card"><h4>Herpes &amp; Syphilis</h4><p>Private, clear communication with a practical treatment plan when warranted.</p></div>
+            <div class="service-card"><h4>Hepatitis B &amp; C</h4><p>Routine screening as part of comprehensive sexual health care.</p></div>
+            <div class="service-card"><h4>Treatment &amp; Follow‑Up</h4><p>Prescriptions written same visit, with follow‑up to confirm treatment success.</p></div>
+        </div>
+
+        <p><strong>Why test without symptoms?</strong> Chlamydia, gonorrhea, HIV, and others often show no signs for years. Routine screening is the only way to know your status. <strong>We’re here for annual panels, exposure follow‑up, and peace of mind.</strong></p>
+
+        <hr>
+
+        <!-- ===== WHAT TO EXPECT ===== -->
+        <h2>What to Expect During Your Visit</h2>
+        <ul>
+            <li><strong>Review:</strong> Comprehensive health history, symptoms, and goals.</li>
+            <li><strong>Conversation:</strong> Open, honest discussion about your concerns — no judgment.</li>
+            <li><strong>Examination:</strong> Physical exam, pap smear, or breast exam when clinically appropriate.</li>
+            <li><strong>Testing:</strong> Lab work ordered and explained clearly; rapid results when available.</li>
+            <li><strong>Treatment:</strong> Same‑visit prescriptions for STIs, birth control, and more.</li>
+            <li><strong>Plan:</strong> A clear, structured follow‑up plan with provider access between visits.</li>
+        </ul>
+
+        <div style="background: #f2eeeb; border-radius: 40px; padding: 18px 24px; margin: 20px 0;">
+            <p style="margin: 0; font-weight: 500;">📌 <strong>Confidentiality is absolute:</strong> HIPAA‑compliant · no information shared without your written consent · employer, family, or insurance — only with your permission.</p>
+        </div>
+
+        <!-- ===== FAQ ===== -->
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item"><strong>How long should I wait after exposure for STI testing?</strong><p>It depends on the infection — some are detectable within days, others require 2–6 weeks. Our providers give a personalized timeline for accurate results.</p></div>
+        <div class="faq-item"><strong>Can I get birth control the same day?</strong><p>Yes. For most oral and hormonal methods, we write the prescription during your consultation. For IUDs or implants, we coordinate next steps at your pace.</p></div>
+        <div class="faq-item"><strong>Is everything confidential?</strong><p>Absolutely. All records, test results, and visit details are protected under HIPAA. Nothing is shared outside your care team without your explicit consent.</p></div>
+        <div class="faq-item"><strong>Do you accept Medicaid &amp; uninsured patients?</strong><p>Yes. We accept Medicaid and help uninsured patients access financial assistance and community resources — quality care should never be out of reach.</p></div>
+        <div class="faq-item"><strong>Can I handle multiple concerns in one visit?</strong><p>Absolutely. We encourage you to bring everything — annual exam, birth control questions, STI testing, hormone symptoms — all in one thorough appointment.</p></div>
+
+        <!-- ===== CTA ===== -->
+        <div class="cta-box">
+            <div>
+                <h3>Ready to begin? Schedule your confidential appointment.</h3>
+                <p>Same‑day and telehealth visits available · 7 days a week</p>
+            </div>
+            <a href="#" class="cta-btn">📅 Book now · (307) 206-0884</a>
+        </div>
+
+        <!-- footer -->
+        <div class="post-footer">
+            <div><strong>Serenity Choice Health</strong> — Chicago · Matteson</div>
+            <div class="footer-contact">1552 W 90th St, Chicago, IL 60620 · info@serenitychoicehealth.com</div>
+            <div><span class="small-note">© 2026 · women’s primary care · birth control · STI testing</span></div>
+        </div>
+
+        <!-- note: all services and information sourced from serenitychoicehealth.com -->
+    </div>
+</body>
+</html>
